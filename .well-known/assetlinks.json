@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nugrohosidik94ops.serbajasa",
+        "sha256_cert_fingerprints": ["89:95:02:4F:D6:C6:EA:CD:3C:6C:8A:3D:FA:D4:9A:30:7C:1F:B2:8F:43:E3:E2:9A:7D:EE:C8:B2:6B:FA:D2:91"]
+      }
+    }]
